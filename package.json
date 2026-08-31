@@ -1,0 +1,26 @@
+{
+  "name": "racingrush",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000R\u0000a\u0000c\u0000i\u0000n\u0000g\u0000R\u0000u\u0000s\u0000h\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Meera1010/RacingRush.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Meera1010/RacingRush/issues"
+  },
+  "homepage": "https://github.com/Meera1010/RacingRush#readme",
+  "devDependencies": {
+    "jest": "^30.5.0"
+  }
+}
