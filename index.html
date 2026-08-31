@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>RacingRush - 2D Racing Game</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="main-menu" class="screen active">
+                <h1>RacingRush</h1>
+                <button id="btn-quick-race">Quick Race</button>
+                <button id="btn-championship">Championship</button>
+                <button id="btn-garage">Garage</button>
+                <button id="btn-settings">Settings</button>
+            </div>
+            
+            <div id="hud" class="screen">
+                <div class="top-bar">
+                    <div id="lap-counter">Lap 1/3</div>
+                    <div id="timer">00:00:00</div>
+                    <div id="position">Pos: 1/8</div>
+                </div>
+                <div class="bottom-bar">
+                    <div id="speedometer">0 km/h</div>
+                    <div id="nitro-bar"><div class="fill"></div></div>
+                </div>
+                <div id="mobile-controls">
+                    <div id="dpad-left">L</div>
+                    <div id="dpad-right">R</div>
+                    <div id="dpad-accel">A</div>
+                    <div id="dpad-brake">B</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Utilities -->
+    <script src="js/utils/Math.js"></script>
+    
+    <!-- Engine -->
+    <script src="js/engine/Time.js"></script>
+    <script src="js/engine/InputManager.js"></script>
+    <script src="js/engine/Renderer.js"></script>
+    <script src="js/engine/PhysicsBody.js"></script>
+    <script src="js/engine/Engine.js"></script>
+
+    <!-- UI -->
+    <script src="js/ui/UIManager.js"></script>
+
+    <!-- Main -->
+    <script src="js/main.js"></script>
+</body>
+</html>
